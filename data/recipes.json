@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "slug": "nasi-goreng-special",
+    "title": "Nasi Goreng Special",
+    "description": "Resep klasik nasi goreng dengan bumbu kaya rasa.",
+    "ingredients": ["Nasi", "Telur", "Bawang Merah", "Bawang Putih", "Kecap"]
+  },
+  {
+    "id": 2,
+    "slug": "sate-ayam-madura",
+    "title": "Sate Ayam Madura",
+    "description": "Sate lezat dengan saus kacang kental.",
+    "ingredients": ["Daging Merah", "Kacang", "Bawang Merah", "Kecap Manis"]
+  }
+]
